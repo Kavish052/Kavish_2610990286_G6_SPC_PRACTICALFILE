@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 1096 >>
+stream
+0 0 0 rg 0 0 595 842 re f
+1 1 1 rg BT /F2 25 Tf 205 760 Td (Practical File) Tj ET
+1 1 1 rg BT /F1 18 Tf 270 715 Td (of) Tj ET
+1 1 1 rg BT /F2 23 Tf 95 665 Td (Fundamentals of C Programming) Tj ET
+1 1 1 rg BT /F2 18 Tf 220 625 Td (\(24CSE0106\)) Tj ET
+1 1 1 rg BT /F2 20 Tf 235 565 Td (Batch-2026) Tj ET
+1 1 1 rg BT /F2 22 Tf 145 510 Td (Bachelor of Engineering \(CSE\)) Tj ET
+1 1 1 rg BT /F2 22 Tf 205 405 Td (CHITKARA UNIVERSITY) Tj ET
+1 1 1 rg BT /F2 13 Tf 85 285 Td (Submitted By) Tj ET
+1 1 1 rg BT /F2 13 Tf 85 265 Td (Kavish Arora) Tj ET
+1 1 1 rg BT /F1 11 Tf 85 245 Td (Roll No. 2610990286) Tj ET
+1 1 1 rg BT /F1 11 Tf 85 225 Td (Group G6, Semester 1st Sem) Tj ET
+1 1 1 rg BT /F2 13 Tf 340 285 Td (Submitted To) Tj ET
+1 1 1 rg BT /F2 13 Tf 340 265 Td (Faculty Name) Tj ET
+1 1 1 rg BT /F1 11 Tf 340 245 Td (Designation, CSE) Tj ET
+1 1 1 rg BT /F2 14 Tf 90 130 Td (Department of Computer Science and Engineering,) Tj ET
+1 1 1 rg BT /F2 13 Tf 55 108 Td (Chitkara University School of Engineering and Technology,) Tj ET
+1 1 1 rg BT /F2 13 Tf 165 86 Td (Chitkara University, Punjab, India) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 2137 >>
+stream
+0.97 0.97 0.97 rg 0 0 595 842 re f
+0 0 0 rg BT /F2 17 Tf 42 800 Td (Practical 4: Variables, Data Types and Constants) Tj ET
+0 0 0 RG 1 w 40 785 m 555 785 l S
+0 0 0 rg BT /F1 10 Tf 42 758 Td (Fundamentals of C Programming | Lecture 9-10) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 728 Td (Aim) Tj ET
+0 0 0 rg BT /F1 10 Tf 42 710 Td (Declare int, float and char variables and a constant, assign values and print them.) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 680 Td (Algorithm) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 662 Td (1. Declare the required variables and include the standard input/output header.) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 647 Td (2. Perform the operations described in the aim.) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 632 Td (3. Display the result using printf\(\).) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 605 Td (Source Code) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 585 Td (#include <stdio.h>) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 574 Td (int main\(void\)) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 563 Td ({) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 552 Td (    const int YEAR = 2026;) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 541 Td (    int number = 25;) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 530 Td (    float price = 49.5f;) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 519 Td (    char grade = 'A';) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 508 Td (    printf\("Integer: %d\\n", number\);) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 497 Td (    printf\("Float: %.2f\\n", price\);) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 486 Td (    printf\("Character: %c\\n", grade\);) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 475 Td (    printf\("Constant year: %d\\n", YEAR\);) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 464 Td (    return 0;) Tj ET
+0 0 0 rg BT /F1 8 Tf 48 453 Td (}) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 434 Td (Output \(program run\)) Tj ET
+0.05 0.05 0.05 rg 42 400 510 130 re f
+1 1 1 rg BT /F1 8 Tf 52 515 Td ($ gcc practical4.c -o practical4) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 502 Td ($ ./practical4) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 489 Td (Integer: 25) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 477 Td (Float: 49.50) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 465 Td (Character: A) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 453 Td (Constant year: 2026) Tj ET
+0 0 0 rg BT /F1 8 Tf 42 28 Td (Kavish Arora | 2610990286 | G6 | 1st Sem) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [5 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000001302 00000 n 
+0000003491 00000 n 
+0000003627 00000 n 
+0000003763 00000 n 
+0000003826 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+3875
+%%EOF
