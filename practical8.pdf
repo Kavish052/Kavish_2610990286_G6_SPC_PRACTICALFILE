@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 1096 >>
+stream
+0 0 0 rg 0 0 595 842 re f
+1 1 1 rg BT /F2 25 Tf 205 760 Td (Practical File) Tj ET
+1 1 1 rg BT /F1 18 Tf 270 715 Td (of) Tj ET
+1 1 1 rg BT /F2 23 Tf 95 665 Td (Fundamentals of C Programming) Tj ET
+1 1 1 rg BT /F2 18 Tf 220 625 Td (\(24CSE0106\)) Tj ET
+1 1 1 rg BT /F2 20 Tf 235 565 Td (Batch-2026) Tj ET
+1 1 1 rg BT /F2 22 Tf 145 510 Td (Bachelor of Engineering \(CSE\)) Tj ET
+1 1 1 rg BT /F2 22 Tf 205 405 Td (CHITKARA UNIVERSITY) Tj ET
+1 1 1 rg BT /F2 13 Tf 85 285 Td (Submitted By) Tj ET
+1 1 1 rg BT /F2 13 Tf 85 265 Td (Kavish Arora) Tj ET
+1 1 1 rg BT /F1 11 Tf 85 245 Td (Roll No. 2610990286) Tj ET
+1 1 1 rg BT /F1 11 Tf 85 225 Td (Group G6, Semester 1st Sem) Tj ET
+1 1 1 rg BT /F2 13 Tf 340 285 Td (Submitted To) Tj ET
+1 1 1 rg BT /F2 13 Tf 340 265 Td (Faculty Name) Tj ET
+1 1 1 rg BT /F1 11 Tf 340 245 Td (Designation, CSE) Tj ET
+1 1 1 rg BT /F2 14 Tf 90 130 Td (Department of Computer Science and Engineering,) Tj ET
+1 1 1 rg BT /F2 13 Tf 55 108 Td (Chitkara University School of Engineering and Technology,) Tj ET
+1 1 1 rg BT /F2 13 Tf 165 86 Td (Chitkara University, Punjab, India) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Length 2584 >>
+stream
+0.97 0.97 0.97 rg 0 0 595 842 re f
+0 0 0 rg BT /F2 16 Tf 42 800 Td (Practical 8: Evaluation of Mathematical Expressions) Tj ET
+0 0 0 RG 1 w 40 785 m 555 785 l S
+0 0 0 rg BT /F1 10 Tf 42 758 Td (Fundamentals of C Programming | Lecture 17-18) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 728 Td (Aim) Tj ET
+0 0 0 rg BT /F1 10 Tf 42 710 Td (Evaluate the expressions visible in the course plan using user-provided values.) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 680 Td (Algorithm) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 662 Td (1. Include the required header files and declare variables.) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 647 Td (2. Read or initialize input values and perform the required calculations.) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 632 Td (3. Display the results and terminate the program.) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 605 Td (Source Code) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 585 Td (#include <stdio.h>) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 575 Td (#include <math.h>) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 565 Td (int main\(void\)) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 555 Td ({) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 545 Td (    double u, a, t, b, c, p;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 535 Td (    printf\("Enter u, a, t, b, c and p: "\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 525 Td (    if \(scanf\("%lf %lf %lf %lf %lf %lf",) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 515 Td (              &u, &a, &t, &b, &c, &p\) != 6 || c == 0\)) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 505 Td (    {) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 495 Td (        printf\("Invalid input \(c must not be zero\).\\n"\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 485 Td (        return 1;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 475 Td (    }) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 465 Td (    printf\("V = %.2f\\n", u + a * t\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 455 Td (    printf\("S = %.2f\\n", u * t + 0.5 * a * t * t\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 445 Td (    printf\("T = %.2f\\n", 2 * a + b / c\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 435 Td (    printf\("H = %.2f\\n", sqrt\(b * b + p * p\)\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 425 Td (    return 0;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 415 Td (}) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 399 Td (Output \(sample run\)) Tj ET
+0.05 0.05 0.05 rg 42 366 510 130 re f
+1 1 1 rg BT /F1 8 Tf 52 480 Td ($ ./practical8) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 467 Td (Enter u, a, t, b, c and p: 2 3 4 6 3 8) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 455 Td (V = 14.00) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 443 Td (S = 32.00) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 431 Td (T = 8.00) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 419 Td (H = 10.00) Tj ET
+0 0 0 rg BT /F1 8 Tf 42 28 Td (Kavish Arora | 2610990286 | G6 | 1st Sem) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [5 0 R 6 0 R] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000001302 00000 n 
+0000003938 00000 n 
+0000004074 00000 n 
+0000004210 00000 n 
+0000004273 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+4322
+%%EOF

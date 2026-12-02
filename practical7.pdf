@@ -29,35 +29,38 @@ stream
 endstream
 endobj
 4 0 obj
-<< /Length 1763 >>
+<< /Length 2153 >>
 stream
 0.97 0.97 0.97 rg 0 0 595 842 re f
-0 0 0 rg BT /F2 17 Tf 42 800 Td (Practical 2: Macros and Preprocessor Directives) Tj ET
+0 0 0 rg BT /F2 16 Tf 42 800 Td (Practical 7: Ternary Operator and Type Casting) Tj ET
 0 0 0 RG 1 w 40 785 m 555 785 l S
-0 0 0 rg BT /F1 10 Tf 42 758 Td (Fundamentals of C Programming | Lecture 5-6) Tj ET
+0 0 0 rg BT /F1 10 Tf 42 758 Td (Fundamentals of C Programming | Lecture 15-16) Tj ET
 0 0 0 rg BT /F2 12 Tf 42 728 Td (Aim) Tj ET
-0 0 0 rg BT /F1 10 Tf 42 710 Td (Use #define constants and comments.) Tj ET
+0 0 0 rg BT /F1 10 Tf 42 710 Td (Find the maximum of three numbers using the ternary operator and demonstrate type casting.) Tj ET
 0 0 0 rg BT /F2 12 Tf 42 680 Td (Algorithm) Tj ET
-0 0 0 rg BT /F1 9 Tf 48 662 Td (1. Declare the required variables and include the standard input/output header.) Tj ET
-0 0 0 rg BT /F1 9 Tf 48 647 Td (2. Perform the operations described in the aim.) Tj ET
-0 0 0 rg BT /F1 9 Tf 48 632 Td (3. Display the result using printf\(\).) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 662 Td (1. Include the required header files and declare variables.) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 647 Td (2. Read or initialize input values and perform the required calculations.) Tj ET
+0 0 0 rg BT /F1 9 Tf 48 632 Td (3. Display the results and terminate the program.) Tj ET
 0 0 0 rg BT /F2 12 Tf 42 605 Td (Source Code) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 585 Td (#include <stdio.h>) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 574 Td (#define PI 3.14159) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 563 Td (#define MESSAGE "C programming") Tj ET
-0 0 0 rg BT /F1 8 Tf 48 552 Td (int main\(void\)) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 541 Td ({) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 530 Td (    /* Display a constant and a message. */) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 519 Td (    printf\("PI = %.5f\\n", PI\);) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 508 Td (    printf\("%s\\n", MESSAGE\);) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 497 Td (    return 0;) Tj ET
-0 0 0 rg BT /F1 8 Tf 48 486 Td (}) Tj ET
-0 0 0 rg BT /F2 12 Tf 42 467 Td (Output \(program run\)) Tj ET
-0.05 0.05 0.05 rg 42 433 510 130 re f
-1 1 1 rg BT /F1 8 Tf 52 548 Td ($ gcc practical2.c -o practical2) Tj ET
-1 1 1 rg BT /F1 8 Tf 52 535 Td ($ ./practical2) Tj ET
-1 1 1 rg BT /F1 8 Tf 52 522 Td (PI = 3.14159) Tj ET
-1 1 1 rg BT /F1 8 Tf 52 510 Td (C programming) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 585 Td (#include <stdio.h>) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 575 Td (int main\(void\)) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 565 Td ({) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 555 Td (    int a = 18, b = 25, c = 12;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 545 Td (    int maximum = \(a > b\) ? \(\(a > c\) ? a : c\)) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 535 Td (                          : \(\(b > c\) ? b : c\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 525 Td (    int x = 7, y = 2;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 515 Td (    float result = \(float\)x / y;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 505 Td (    printf\("Maximum = %d\\n", maximum\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 495 Td (    printf\("Integer division = %d\\n", x / y\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 485 Td (    printf\("After type casting = %.2f\\n", result\);) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 475 Td (    return 0;) Tj ET
+0 0 0 rg BT /F1 7.4 Tf 48 465 Td (}) Tj ET
+0 0 0 rg BT /F2 12 Tf 42 449 Td (Output \(sample run\)) Tj ET
+0.05 0.05 0.05 rg 42 416 510 130 re f
+1 1 1 rg BT /F1 8 Tf 52 530 Td ($ ./practical7) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 517 Td (Maximum = 25) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 505 Td (Integer division = 3) Tj ET
+1 1 1 rg BT /F1 8 Tf 52 493 Td (After type casting = 3.50) Tj ET
 0 0 0 rg BT /F1 8 Tf 42 28 Td (Kavish Arora | 2610990286 | G6 | 1st Sem) Tj ET
 endstream
 endobj
@@ -80,12 +83,12 @@ xref
 0000000079 00000 n 
 0000000154 00000 n 
 0000001302 00000 n 
-0000003117 00000 n 
-0000003253 00000 n 
-0000003389 00000 n 
-0000003452 00000 n 
+0000003507 00000 n 
+0000003643 00000 n 
+0000003779 00000 n 
+0000003842 00000 n 
 trailer
 << /Size 9 /Root 8 0 R >>
 startxref
-3501
+3891
 %%EOF
